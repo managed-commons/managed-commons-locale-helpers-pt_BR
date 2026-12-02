@@ -1,7 +1,7 @@
 <Project>
     <PropertyGroup>
         <LangVersion>preview</LangVersion>
-        <Version>2.0.2</Version>
+        <Version>2.0.3</Version>
         <Authors>Rafael Teixeira</Authors>
         <Company>Managed Commons Team</Company>
         <PackageLicenseExpression>MIT</PackageLicenseExpression>
@@ -10,8 +10,8 @@
         <Description>Holds a utility class to translate numbers to it's written form in Brazilian Portuguese</Description>
         <Copyright>Copyright (c) 2005-2026 Rafael 'Monoman' Teixeira, Managed Commons Team</Copyright>
         <Notes>
-            - Eliminated dependency on Commons.Core (version 2.0.1)
-            - Simplified project structure and build process
+  - NuGet packages updated:
+    + NUnit3TestAdapter       6.3.1   -> 6.4.0
         </Notes>
     </PropertyGroup>
     <ItemGroup>
